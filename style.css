@@ -343,6 +343,12 @@ body {
     word-break: break-word;
 }
 
+.skills-section {
+    background-color: var(--bg-main);
+    border-top: 1px solid var(--card-border);
+    position: relative;
+    overflow: hidden;
+}
 /* ==========================================================================
    Activities Section
    ========================================================================== */
